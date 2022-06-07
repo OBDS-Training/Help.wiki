@@ -57,3 +57,23 @@ Images can be embedded in the page using the Markdown syntax below:
 
 * The square brackets contain alternate text that will be displayed if the image cannot be displayed.
 * The round brackets contain the name of the image file to display.
+
+## Sections
+
+New sections of documentation can be created as sub-directories that include a file named `_index.md`.
+
+That file must include only a YAML header. 
+
+For example:
+
+```
+---
+title: "SSH"
+description: "SSH Doks."
+lead: ""
+date: 2020-10-06T08:49:15+00:00
+lastmod: 2020-10-06T08:49:15+00:00
+draft: false
+images: []
+---
+```
