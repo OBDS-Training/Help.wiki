@@ -1,11 +1,14 @@
-## Contents sub-directory
+## Content sub-directory
 
 The contents of the documentation pages are stored in the sub-directory `content/en/docs/`.
 
-## Minimal
+## Minimal pages
 
 At a minimum, a new page of documentation can be created as an arbitrarily named Markdown file that contains a YAML header.
-For instance:
+
+Those markdown files can be organised within sub-directories, that typically represent sub-sections of documentation.
+
+Example of a YAML header:
 
 ```
 ---
@@ -37,3 +40,20 @@ The field `weight:` must be set to a unique value that controls the ordering of 
   and the digit in the tens is used to order pages within each section.
 
 The field `toc` controls the presence of a table of content within each page of documentation.
+
+## Pages that include images
+
+A page of documentation that includes images is organised as a sub-directory that contains a file named `index.md` and the files that contain the images that are included in that page.
+
+For instance, instead of a file named `topic.md`, create a sub-directory and a file named `topic/index.md`.
+
+Then, place the files that contain the images inside that same directory.
+
+Images can be embedded in the page using the Markdown syntax below:
+
+```
+![Alternate text.](image.png)
+```
+
+* The square brackets contain alternate text that will be displayed if the image cannot be displayed.
+* The round brackets contain the name of the image file to display.
