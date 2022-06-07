@@ -36,7 +36,7 @@ The field `menu: docs: parent:` must be set to the same value for all pages that
 The field `weight:` must be set to a unique value that controls the ordering of pages within and between sections.
 
 * Smaller values of `weight` appear earlier in the earlier pages of the documentation.
-* So far the digit in the hundreds is kept the same for all the pages in the same section of the documentation,
+* So far, the digit in the hundreds is kept the same for all the pages in the same section of the documentation,
   and the digit in the tens is used to order pages within each section.
 
 The field `toc` controls the presence of a table of content within each page of documentation.
@@ -57,6 +57,14 @@ Images can be embedded in the page using the Markdown syntax below:
 
 * The square brackets contain alternate text that will be displayed if the image cannot be displayed.
 * The round brackets contain the name of the image file to display.
+
+So far, captions are written using the following syntax:
+
+```
+<p align='center'><i>Figure caption.</i></p>
+```
+
+* This HTML snippet displays the caption as a paragraph that is centered under the image.
 
 ## Sections
 
