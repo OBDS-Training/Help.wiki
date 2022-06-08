@@ -34,6 +34,8 @@ The fields `date` and `lastmod` can be left out of date, as they are not current
 The field `menu: docs: parent:` must be set to the same value for all pages that belong to the same section of documentation.
 
 The field `weight:` must be set to a unique value that controls the ordering of pages within and between sections.
+The ordering of pages controls the automatically generated links at the bottom of each page, to the previous page
+and the next page.
 
 * Smaller values of `weight` appear earlier in the earlier pages of the documentation.
 * So far, the digit in the hundreds is kept the same for all the pages in the same section of the documentation,
