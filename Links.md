@@ -3,11 +3,15 @@
 Cross-references within pages of this documentation can be formatted as follows:
 
 ```
-[Help]({{< relref "contact" >}})
+[Link text]({{< relref "page#anchor" >}})
 ```
 
-In this example, `"contact"` is the basename of the file `docs/help/contact.md`.
-This syntax should only be used for pages named unambiguously.
+Specifically:
+
+* The link text is usually set to the title of the target page
+* The value given to the `relref` function is usually the path to a page, optionally followed by an anchor to a header in that page.
+
+See <https://gohugo.io/functions/relref/> for more information.
 
 Alternatively, to link directly to a header in a page, use the following format.
 
