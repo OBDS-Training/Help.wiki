@@ -3,13 +3,18 @@
 Cross-references within pages of this documentation are formatted as follows:
 
 ```
-[Link text](relative/path/to/page#anchor)
+[Link text][link-definition]
+
+[link-definition]: relative/path/to/page#anchor
 ```
 
 Specifically:
 
-* The square brackets contain the text displayed on the web page for the link
-* The round brackets contain the URL of the link, as a relative path to the relevant file
+* The link text is usually set to the title of the target page
+* The link definition is an arbitrary name defined once in the page, and cross-referenced one or more times in the page.
+* Link definitions are grouped together at the bottom of each Markdown file.
+
+round brackets contain the URL of the link, as a relative path to the relevant file
   (e.g. `../other/page#anchor`).
   The URL may include anchors to directly point to the relevant header in the
   target web page, where applicable.
@@ -19,9 +24,9 @@ Specifically:
 Links to external website (i.e., any web page that is not part of this documentation) are formatted as follows:
 
 ```
-[Link text →][link1-definition]
+[Link text →][link-definition]
 
-[link1-definition]: url#anchor
+[link-definition]: url#anchor
 ```
 
 Specifically:
