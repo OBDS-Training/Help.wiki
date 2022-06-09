@@ -1,6 +1,15 @@
 ## Internal links
 
-Cross-references within pages of this documentation are formatted as follows:
+Cross-references within pages of this documentation can be formatted as follows:
+
+```
+[Help]({{< relref "contact" >}})
+```
+
+In this example, `"contact"` is the basename of the file `docs/help/contact.md`.
+This syntax should only be used for pages named unambiguously.
+
+Alternatively, to link directly to a header in a page, use the following format.
 
 ```
 [Link text][link-definition]
