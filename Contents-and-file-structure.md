@@ -85,12 +85,10 @@ date: 2020-10-06T08:49:15+00:00
 lastmod: 2020-10-06T08:49:15+00:00
 draft: false
 images: []
-weight: -10
+weight: 10
 ---
 ```
 
 Notably:
 
 * The `weight` controls the order of menu links in the navigation menu on the left.
-  For some reason, in this case, sections are ordered in decreasing weight.
-  A workaround is to use negative weights until this issue is resolved.
