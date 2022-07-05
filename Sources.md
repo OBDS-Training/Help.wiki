@@ -4,4 +4,4 @@
 
 ## Conda
 
-- Kevin is using this version of the OBDS Conda workshop for inspiration <https://github.com/OBDS-Training/OBDS_Open_Workshop_Materials/blob/master/1_Conda/3_Conda_intro_CCB_Rcourse.md>
+- Kevin used this version of the OBDS Conda workshop for inspiration <https://github.com/OBDS-Training/OBDS_Open_Workshop_Materials/blob/master/1_Conda/3_Conda_intro_CCB_Rcourse.md>
