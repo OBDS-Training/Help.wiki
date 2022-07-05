@@ -9,7 +9,7 @@ Cross-references within pages of this documentation can be formatted as follows:
 Specifically:
 
 * The value `Link text` is usually set to the title of the target page
-* The value `page#anchor given to the `relref` function is usually the path to a page, optionally followed by an anchor to a header in that page (e.g., `/docs/linux/introduction#what-is-bash`).
+* The value `page#anchor` given to the `relref` function is usually the path to a page, optionally followed by an anchor to a header in that page (e.g., `/docs/linux/introduction#what-is-bash`).
 
 See <https://gohugo.io/functions/relref/> for more information.
 
