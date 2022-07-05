@@ -8,29 +8,10 @@ Cross-references within pages of this documentation can be formatted as follows:
 
 Specifically:
 
-* The link text is usually set to the title of the target page
-* The value given to the `relref` function is usually the path to a page, optionally followed by an anchor to a header in that page.
+* The value `Link text` is usually set to the title of the target page
+* The value `page#anchor given to the `relref` function is usually the path to a page, optionally followed by an anchor to a header in that page (e.g., `/docs/linux/introduction#what-is-bash`).
 
 See <https://gohugo.io/functions/relref/> for more information.
-
-Alternatively, to link directly to a header in a page, use the following format.
-
-```
-[Link text][link-definition]
-
-[link-definition]: relative/path/to/page#anchor
-```
-
-Specifically:
-
-* The link text is usually set to the title of the target page
-* The link definition is an arbitrary name defined once in the page, and cross-referenced one or more times in the page.
-* Link definitions are grouped together at the bottom of each Markdown file.
-
-round brackets contain the URL of the link, as a relative path to the relevant file
-  (e.g. `../other/page#anchor`).
-  The URL may include anchors to directly point to the relevant header in the
-  target web page, where applicable.
 
 ## External links
 
