@@ -2,6 +2,8 @@ Welcome to the wimm_ccb_doks wiki!
 
 ## Local testing
 
+Install node.js from <https://nodejs.org/en/>.
+
 In a Terminal application, change directory to the root of the repository and run:
 
 ```bash
