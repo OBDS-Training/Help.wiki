@@ -12,8 +12,8 @@ For example:
 
 ```
 ---
-title: "SSH"
-description: "SSH Doks."
+title: "Connect to CCB"
+description: "Connecting Doks."
 lead: ""
 date: 2020-10-06T08:49:15+00:00
 lastmod: 2020-10-06T08:49:15+00:00
@@ -25,4 +25,5 @@ weight: 10
 
 Notably:
 
-* The `weight` controls the order of menu links in the navigation menu on the left.
+* The field `title` controls the title of the collapsible menu in the navigation menu on the left.
+* The field `weight` controls the order of menu links in the navigation menu on the left.
