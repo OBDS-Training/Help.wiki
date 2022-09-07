@@ -1,4 +1,4 @@
-## Content sub-directory
+## Website contents
 
 The contents of the documentation pages are stored in the sub-directory `content/en/docs/`.
 
