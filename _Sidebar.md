@@ -1,7 +1,7 @@
 # Pages
 
 * [Home][home]
-* [Setup & Testing][test-localhost]
+* [Setup & Testing][Setup-&-Testing]
 * [Directory structure][directory-structure]
 * [File structure][file-structure]
 * [Markup][markup]
