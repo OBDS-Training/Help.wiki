@@ -1,4 +1,4 @@
-## Setup
+## Setup & Testing
 
 ### Install Node.js
 
