@@ -4,6 +4,16 @@
 
 Install node.js from <https://nodejs.org/en/>.
 
+### Add nodejs to the PATH (Windows)
+
+On Windows, you may need to add `/c/Program\ Files/nodejs/` to the PATH.
+
+To do so, add the following line to your `~/.bashrc`:
+
+```
+export PATH="$PATH:/c/Program Files/nodejs/"
+```
+
 ### Clone the repository
 
 ```bash
