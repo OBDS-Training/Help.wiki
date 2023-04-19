@@ -5,7 +5,7 @@
 * [Directory structure][directory-structure]
 * [File structure][file-structure]
 * [Markup][markup]
-* [Quarto Markdown][Quarto-Markdown]
+* [Quarto Markdown][quarto-markdown]
 * [Links][links]
 * [Sources][sources]
 
@@ -15,4 +15,5 @@
 [setup-and-testing]: https://github.com/OBDS-Training/Help/wiki/Setup-&-Testing
 [sources]: https://github.com/OBDS-Training/Help/wiki/Sources
 [markup]: https://github.com/OBDS-Training/Help/wiki/Markup
+[quarto-markdown]: https://github.com/OBDS-Training/Help/wiki/Quarto-Markdown
 [links]: https://github.com/OBDS-Training/Help/wiki/Links
