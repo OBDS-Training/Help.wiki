@@ -5,6 +5,7 @@
 * [Directory structure][directory-structure]
 * [File structure][file-structure]
 * [Markup][markup]
+* [Quarto Markdown][Quarto-Markdown]
 * [Links][links]
 * [Sources][sources]
 
